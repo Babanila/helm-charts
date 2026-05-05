@@ -3,7 +3,7 @@ entries:
   cupcatcafe:
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-05-05T13:16:45.681435+02:00"
+    created: "2026-05-05T13:23:49.873419+02:00"
     description: "A Helm chart for CupCat Café — where pixel cats serve cupcakes \U0001F9C1"
     digest: aea2827b3c624348a92ab2c1fc6838a9aac23d387166a8c2fadf40c501794ab6
     name: cupcatcafe
@@ -11,4 +11,4 @@ entries:
     urls:
     - https://babanila.github.io/helm-charts/cupcatcafe-0.1.0.tgz
     version: 0.1.0
-generated: "2026-05-05T13:16:45.674872+02:00"
+generated: "2026-05-05T13:23:49.871106+02:00"
